@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security Overview | DPC Desktop</title>
+  <meta name="description" content="Infrastructure and data protection overview for DPC Desktop, operated by Gaines Capital LLC.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark">DPC</span>
+        <span>DPC Desktop&trade;</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./index.html#pricing">Pricing</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms</a>
+        <a href="./hipaa-notice.html">Non-PHI Notice</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="legal-hero">
+      <div class="container narrow">
+        <span class="eyebrow">Infrastructure &amp; Data Protection</span>
+        <h1>Security Overview</h1>
+        <p class="legal-meta">Last Updated: December 1, 2026 | Operator: Gaines Capital LLC</p>
+      </div>
+    </section>
+
+    <section class="legal-body">
+      <div class="container narrow">
+        <p>
+          Even though DPC Desktop is a strictly Non-PHI front-office workspace, we treat every clinic's business data, domain configuration, and contact lists with disciplined security practices.
+        </p>
+
+        <h2>1. Workspace Isolation &amp; Access Controls</h2>
+        <ul>
+          <li><strong>Logical Tenant Separation:</strong> Each clinic operates inside its own dedicated sub-account workspace with isolated calendars, websites, pipelines, and messaging logs.</li>
+          <li><strong>Role-Based Staff Access:</strong> Clinics can add unlimited staff seats and assign role-based permissions so front-office coordinators, marketers, and owners only see what they need.</li>
+          <li><strong>Two-Factor Authentication (2FA):</strong> Workspace logins support two-factor authentication to protect clinic accounts against unauthorized access.</li>
+        </ul>
+
+        <h2>2. Encryption in Transit &amp; at Rest</h2>
+        <ul>
+          <li>All public clinic pages, booking widgets, and workspace sessions are served over HTTPS/TLS encryption.</li>
+          <li>Underlying cloud infrastructure encrypts stored workspace data at rest using industry-standard encryption protocols.</li>
+        </ul>
+
+        <h2>3. Payment Security</h2>
+        <p>
+          All subscription billing, trial conversions, and setup add-on payments are processed through Stripe. Gaines Capital LLC never stores raw credit card numbers on its own servers.
+        </p>
+
+        <h2>4. Email &amp; Telecom Deliverability Hygiene</h2>
+        <p>
+          We configure dedicated clinic sending subdomains with SPF, DKIM, and DMARC authentication records, and support A2P 10DLC registration for clinic SMS numbers to protect sender reputation and prevent spoofing.
+        </p>
+
+        <h2>5. Data Minimization &amp; Non-PHI Boundary</h2>
+        <p>
+          The strongest clinical security control is data minimization: keeping medical records and PHI completely outside your marketing stack. By keeping clinical data in your EHR and limiting DPC Desktop to Non-PHI front-office workflows, your clinic reduces its compliance surface area.
+        </p>
+
+        <h2>6. Reporting a Security Issue</h2>
+        <p>
+          If you discover a potential security concern or unauthorized account activity, email <a href="mailto:help@m.dpcdesktop.com">help@m.dpcdesktop.com</a> immediately with "Security Report" in the subject line.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Gaines Capital LLC. Spokane, WA.</span>
+        <span>
+          <a href="./index.html">Home</a> |
+          <a href="./privacy.html">Privacy</a> |
+          <a href="./terms.html">Terms</a> |
+          <a href="./hipaa-notice.html">HIPAA Notice</a> |
+          <a href="./security.html">Security</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
